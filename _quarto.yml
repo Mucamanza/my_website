@@ -15,6 +15,9 @@ website:
       - href: projects.qmd
         text: Projects
     right:
+      - text: CV
+        href: CV.pdf
+        target: _blank
       - icon: envelope-fill
         href: mailto:mentormucamanza@gmail.com
         aria-label: Email

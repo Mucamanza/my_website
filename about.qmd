@@ -30,6 +30,8 @@ Technology.
 - AI-Powered Trading Bots
 - Cryptocurrency, Forex, FinTech & Online Income
 
+[Download my full CV](CV.pdf){.btn .btn-primary role="button" target="_blank"}
+
 ## Contact & Links
 
 ::: {.social-links}

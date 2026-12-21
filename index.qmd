@@ -17,7 +17,7 @@ I am an Applied Mathematics student at the University of Rwanda (UR), passionate
 I focus on building intelligent systems, machine learning applications, and AI-powered trading solutions for cryptocurrency and Forex markets.
 
 ::: hero-buttons
-[About Me](about.qmd){.btn .btn-outline-primary role="button"} [Projects](projects.qmd){.btn .btn-primary role="button"}
+[About Me](about.qmd){.btn .btn-outline-primary role="button"} [Projects](projects.qmd){.btn .btn-outline-primary role="button"} [Download CV](CV.pdf){.btn .btn-primary role="button" target="_blank"}
 :::
 
 ::: social-links
