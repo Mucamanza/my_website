@@ -1,0 +1,36 @@
+---
+title: "Projects"
+---
+
+Projects in artificial intelligence, web development and financial technology,
+most recent first.
+
+::: {.project-card}
+### Rwanda AI People Tracking System
+<span class="project-meta">AI & Software Development · 2026 · In development</span>
+
+- Person detection and tracking in CCTV videos
+- Temporary person identification
+- People counting and movement analysis
+- Dashboard for statistics and reporting
+:::
+
+::: {.project-card}
+### Group5 Fake News Detection Web Application
+<span class="project-meta">Web Application Development · 2026 · Deployed</span>
+
+- Developed and deployed a Streamlit-based web application
+
+[Open the app](https://group5-fake-news.streamlit.app/){.btn .btn-sm .btn-outline-primary target="_blank"}
+:::
+
+::: {.project-card}
+### Crypto Flow Signals / AI Trading Bot
+<span class="project-meta">Financial Technology & AI Trading · Ongoing</span>
+
+- Automated cryptocurrency and Forex trading systems
+- Financial market analysis and trading automation
+- Risk management and algorithmic trading technologies
+
+[Visit Mucamanza Crypto Hub](https://www.mucamanzacryptohub.com/){.btn .btn-sm .btn-outline-primary target="_blank"}
+:::

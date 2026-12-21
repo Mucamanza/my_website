@@ -1,0 +1,37 @@
+---
+title: "About"
+---
+
+I am an aspiring AI and Software Developer from Rwanda 🇷🇼, currently pursuing
+Applied Mathematics at the University of Rwanda. My academic journey has
+strengthened my analytical thinking, mathematical reasoning, and
+problem-solving abilities.
+
+I am passionate about leveraging Artificial Intelligence, Python programming,
+and Machine Learning to develop innovative technology solutions. My interests
+include AI-powered applications, automated trading systems, financial market
+analysis, FinTech innovation, and digital entrepreneurship. I also explore
+online income opportunities through technology, digital platforms, and
+automated financial solutions.
+
+My long-term vision is to contribute to technological innovation in Rwanda and
+beyond through Artificial Intelligence, Software Development, and Financial
+Technology.
+
+## Education
+
+- **BSc in Applied Mathematics**, University of Rwanda (2023 – present)
+
+## Interests & Skills
+
+- Python Programming
+- Artificial Intelligence & Machine Learning
+- Software Development
+- AI-Powered Trading Bots
+- Cryptocurrency, Forex, FinTech & Online Income
+
+## Contact & Links
+
+::: {.social-links}
+[<i class="bi bi-envelope-fill"></i> Email](mailto:mentormucamanza@gmail.com) [<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/mucamanza){target="_blank"} [<i class="bi bi-github"></i> GitHub](https://github.com/Mucamanza){target="_blank"} [<i class="bi bi-globe"></i> Website](https://www.mucamanzacryptohub.com/){target="_blank"}
+:::
