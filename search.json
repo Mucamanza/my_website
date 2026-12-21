@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "MUCUNGUZI Jean Pierre",
     "section": "",
-    "text": "MUCUNGUZI Jean Pierre\n\nApplied Mathematics · AI Developer · FinTech · Online Income\n\nI am an Applied Mathematics student at the University of Rwanda (UR), passionate about Artificial Intelligence, Software Development, Financial Technology, and Online Income opportunities.\nI focus on building intelligent systems, machine learning applications, and AI-powered trading solutions for cryptocurrency and Forex markets.\n\nAbout Me Projects Download CV\n\n\n Email  LinkedIn  GitHub  Website"
+    "text": "MUCUNGUZI Jean Pierre\n\nApplied Mathematics · AI Developer · FinTech · Online Income\n\nI am an Applied Mathematics student at the University of Rwanda (UR), passionate about Artificial Intelligence, Software Development, Financial Technology, and Online Income opportunities.\nI focus on building intelligent systems, machine learning applications, and AI-powered trading solutions for cryptocurrency and Forex markets.\nI also analyse and map climate data using R, Python and ArcGIS, turning results into clear charts and maps.\n\nAbout Me Projects Download CV\n\n\n Email  LinkedIn  GitHub  Website"
   },
   {
     "objectID": "about.html",
@@ -18,14 +18,14 @@
     "href": "about.html#education",
     "title": "About",
     "section": "Education",
-    "text": "Education\n\nBSc in Applied Mathematics, University of Rwanda (2023 – present)"
+    "text": "Education\n\nBSc in Applied Mathematics, University of Rwanda, College of Science and Technology (2023 – present)\n\nSpecialising in geospatial statistics, with a strong grounding in mathematics, statistics and data analysis\nUsing R, Python and ArcGIS in practical data analysis work"
   },
   {
     "objectID": "about.html#interests-skills",
     "href": "about.html#interests-skills",
     "title": "About",
     "section": "Interests & Skills",
-    "text": "Interests & Skills\n\nPython Programming\nArtificial Intelligence & Machine Learning\nSoftware Development\nAI-Powered Trading Bots\nCryptocurrency, Forex, FinTech & Online Income\n\nDownload my full CV"
+    "text": "Interests & Skills\n\nPython Programming\nData Analysis with R and Python\nGeospatial Analysis with GIS and ArcGIS\nClimate Data Preparation and Visualisation\nArtificial Intelligence & Machine Learning\nSoftware Development\nAI-Powered Trading Bots\nCryptocurrency, Forex, FinTech & Online Income\n\nDownload my full CV"
   },
   {
     "objectID": "about.html#contact-links",
@@ -39,6 +39,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Projects in artificial intelligence, web development and financial technology, most recent first.\n\nRwanda AI People Tracking System\nAI & Software Development · 2026 · In development\n\nPerson detection and tracking in CCTV videos\nTemporary person identification\nPeople counting and movement analysis\nDashboard for statistics and reporting\n\n\n\nGroup5 Fake News Detection Web Application\nWeb Application Development · 2026 · Deployed\n\nDeveloped and deployed a Streamlit-based web application\n\nOpen the app\n\n\nCrypto Flow Signals / AI Trading Bot\nFinancial Technology & AI Trading · Ongoing\n\nAutomated cryptocurrency and Forex trading systems\nFinancial market analysis and trading automation\nRisk management and algorithmic trading technologies\n\nVisit Mucamanza Crypto Hub"
+    "text": "Projects in artificial intelligence, climate data analysis, web development and financial technology.\n\nRwanda AI People Tracking System\nAI & Software Development · 2026 · In development\n\nPerson detection and tracking in CCTV videos\nTemporary person identification\nPeople counting and movement analysis\nDashboard for statistics and reporting\n\n\n\nClimate Data Analysis and Mapping\nData Analysis & Geospatial Statistics · R · Python · ArcGIS\n\nCleaned and prepared climate datasets for analysis\nProduced charts and maps to show trends and patterns in the data\nSupported data analysis and spatial mapping using R and ArcGIS\nTurned results into clear visual summaries that non-specialists can understand\n\n\n\nGroup5 Fake News Detection Web Application\nWeb Application Development · 2026 · Deployed\n\nDeveloped and deployed a Streamlit-based web application\n\nOpen the app\n\n\nCrypto Flow Signals / AI Trading Bot\nFinancial Technology & AI Trading · Ongoing\n\nAutomated cryptocurrency and Forex trading systems\nFinancial market analysis and trading automation\nRisk management and algorithmic trading technologies\n\nVisit Mucamanza Crypto Hub"
   }
 ]
