@@ -2,8 +2,8 @@
 title: "Projects"
 ---
 
-Projects in artificial intelligence, web development and financial technology,
-most recent first.
+Projects in artificial intelligence, climate data analysis, web development
+and financial technology.
 
 ::: {.project-card}
 ### Rwanda AI People Tracking System
@@ -13,6 +13,16 @@ most recent first.
 - Temporary person identification
 - People counting and movement analysis
 - Dashboard for statistics and reporting
+:::
+
+::: {.project-card}
+### Climate Data Analysis and Mapping
+<span class="project-meta">Data Analysis & Geospatial Statistics · R · Python · ArcGIS</span>
+
+- Cleaned and prepared climate datasets for analysis
+- Produced charts and maps to show trends and patterns in the data
+- Supported data analysis and spatial mapping using R and ArcGIS
+- Turned results into clear visual summaries that non-specialists can understand
 :::
 
 ::: {.project-card}

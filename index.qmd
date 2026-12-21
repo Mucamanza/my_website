@@ -16,6 +16,8 @@ I am an Applied Mathematics student at the University of Rwanda (UR), passionate
 
 I focus on building intelligent systems, machine learning applications, and AI-powered trading solutions for cryptocurrency and Forex markets.
 
+I also analyse and map climate data using R, Python and ArcGIS, turning results into clear charts and maps.
+
 ::: hero-buttons
 [About Me](about.qmd){.btn .btn-outline-primary role="button"} [Projects](projects.qmd){.btn .btn-outline-primary role="button"} [Download CV](CV.pdf){.btn .btn-primary role="button" target="_blank"}
 :::
