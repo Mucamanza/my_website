@@ -2,7 +2,7 @@
 title: "About"
 ---
 
-I am an aspiring AI and Software Developer from Rwanda 🇷🇼, currently pursuing
+I am an aspiring AI Analyser from Rwanda 🇷🇼, currently pursuing
 Applied Mathematics at the University of Rwanda. My academic journey has
 strengthened my analytical thinking, mathematical reasoning, and
 problem-solving abilities.
