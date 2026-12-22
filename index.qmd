@@ -9,7 +9,7 @@ page-layout: full
 # MUCUNGUZI Jean Pierre
 
 ::: tagline
-Applied Mathematics · AI Developer · FinTech · Online Income
+Applied Mathematics · AI Analyser · FinTech · Online Income
 :::
 
 I am an Applied Mathematics student at the University of Rwanda (UR), passionate about Artificial Intelligence, Software Development, Financial Technology, and Online Income opportunities.
