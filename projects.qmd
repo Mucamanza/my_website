@@ -13,6 +13,8 @@ and financial technology.
 - Temporary person identification
 - People counting and movement analysis
 - Dashboard for statistics and reporting
+
+[Open the app](https://rwanda-ai-tracking.streamlit.app/){.btn .btn-sm .btn-outline-primary target="_blank"}
 :::
 
 ::: {.project-card}
