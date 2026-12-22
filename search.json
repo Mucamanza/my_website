@@ -7,13 +7,6 @@
     "text": "MUCUNGUZI Jean Pierre\n\nApplied Mathematics · AI Developer · FinTech · Online Income\n\nI am an Applied Mathematics student at the University of Rwanda (UR), passionate about Artificial Intelligence, Software Development, Financial Technology, and Online Income opportunities.\nI focus on building intelligent systems, machine learning applications, and AI-powered trading solutions for cryptocurrency and Forex markets.\nI also analyse and map climate data using R, Python and ArcGIS, turning results into clear charts and maps.\n\nAbout Me Projects Download CV\n\n\n Email  LinkedIn  GitHub  Website"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Projects in artificial intelligence, climate data analysis, web development and financial technology.\n\nRwanda AI People Tracking System\nAI & Software Development · 2026 · In development\n\nPerson detection and tracking in CCTV videos\nTemporary person identification\nPeople counting and movement analysis\nDashboard for statistics and reporting\n\nOpen the app\n\n\nClimate Data Analysis and Mapping\nData Analysis & Geospatial Statistics · R · Python · ArcGIS\n\nCleaned and prepared climate datasets for analysis\nProduced charts and maps to show trends and patterns in the data\nSupported data analysis and spatial mapping using R and ArcGIS\nTurned results into clear visual summaries that non-specialists can understand\n\n\n\nGroup5 Fake News Detection Web Application\nWeb Application Development · 2026 · Deployed\n\nDeveloped and deployed a Streamlit-based web application\n\nOpen the app\n\n\nCrypto Flow Signals / AI Trading Bot\nFinancial Technology & AI Trading · Ongoing\n\nAutomated cryptocurrency and Forex trading systems\nFinancial market analysis and trading automation\nRisk management and algorithmic trading technologies\n\nVisit Mucamanza Crypto Hub"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -40,5 +33,12 @@
     "title": "About",
     "section": "Contact & Links",
     "text": "Contact & Links\n\n Email  LinkedIn  GitHub  Website"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Projects in artificial intelligence, climate data analysis, web development and financial technology.\n\nRwanda AI People Tracking System\nAI & Software Development · 2026 · Deployed\n\nPerson detection and tracking in CCTV videos\nTemporary person identification\nPeople counting and movement analysis\nDashboard for statistics and reporting\n\nOpen the app\n\n\nClimate Data Analysis and Mapping\nData Analysis & Geospatial Statistics · R · Python · ArcGIS\n\nCleaned and prepared climate datasets for analysis\nProduced charts and maps to show trends and patterns in the data\nSupported data analysis and spatial mapping using R and ArcGIS\nTurned results into clear visual summaries that non-specialists can understand\n\n\n\nGroup5 Fake News Detection Web Application\nWeb Application Development · 2026 · Deployed\n\nDeveloped and deployed a Streamlit-based web application\n\nOpen the app\n\n\nCrypto Flow Signals / AI Trading Bot\nFinancial Technology & AI Trading · Ongoing\n\nAutomated cryptocurrency and Forex trading systems\nFinancial market analysis and trading automation\nRisk management and algorithmic trading technologies\n\nVisit Mucamanza Crypto Hub"
   }
 ]
