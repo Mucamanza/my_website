@@ -7,7 +7,7 @@ and financial technology.
 
 ::: {.project-card}
 ### Rwanda AI People Tracking System
-<span class="project-meta">AI & Software Development · 2026 · In development</span>
+<span class="project-meta">AI & Software Development · 2026 · Deployed</span>
 
 - Person detection and tracking in CCTV videos
 - Temporary person identification
