@@ -28,13 +28,21 @@ Technology.
 
 - **Data Science Training Program**, EduConnect Rwanda (February – August 2025, 6 months)
   - Practical data analysis, visualisation and problem solving
+
+  [View certificate](certificates/data-science-educonnect.pdf){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
 - **Geospatial Data Analytics**, DATA+ Rwanda (April – May 2025, 4 weeks)
   - Spatial analysis (buffers and overlays), map design in ArcGIS, Python for spatial data (Google Colab), and satellite image analysis (Google Earth Engine)
+
+  [View certificate](certificates/geospatial-data-analytics.jpg){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
 - **Software Development: Beginner, Intermediate and Advanced**, Digital Talent Programme (DTP), Rwanda Ministry of ICT and Innovation, with Cornerstone and IHS (May 2025)
+
+  [View Beginner certificate](certificates/software-development-beginner.pdf){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"} [View Intermediate certificate](certificates/software-development-intermediate.pdf){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"} [View Advanced certificate](certificates/software-development-advanced.pdf){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
 
 ## Workshops
 
 - **The Role of Artificial Intelligence in Improving Livelihoods**, with a focus on employment and skills development: certificate of participation, University of Rwanda College of Science and Technology, with KOICA and KORAA (29 March 2025)
+
+  [View certificate](certificates/ai-livelihoods-workshop.jpg){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
 
 ## Interests & Skills
 
