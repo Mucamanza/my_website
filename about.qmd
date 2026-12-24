@@ -24,6 +24,18 @@ Technology.
   - Specialising in geospatial statistics, with a strong grounding in mathematics, statistics and data analysis
   - Using R, Python and ArcGIS in practical data analysis work
 
+## Certifications
+
+- **Data Science Training Program**, EduConnect Rwanda (February – August 2025, 6 months)
+  - Practical data analysis, visualisation and problem solving
+- **Geospatial Data Analytics**, DATA+ Rwanda (April – May 2025, 4 weeks)
+  - Spatial analysis (buffers and overlays), map design in ArcGIS, Python for spatial data (Google Colab), and satellite image analysis (Google Earth Engine)
+- **Software Development: Beginner, Intermediate and Advanced**, Digital Talent Programme (DTP), Rwanda Ministry of ICT and Innovation, with Cornerstone and IHS (May 2025)
+
+## Workshops
+
+- **The Role of Artificial Intelligence in Improving Livelihoods**, with a focus on employment and skills development: certificate of participation, University of Rwanda College of Science and Technology, with KOICA and KORAA (29 March 2025)
+
 ## Interests & Skills
 
 - Python Programming
