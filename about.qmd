@@ -44,6 +44,12 @@ Technology.
 
   [View certificate](certificates/ai-livelihoods-workshop.jpg){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
 
+## Awards
+
+- **Rank V2, Crypto Flow Bot community**: certificate of achievement for dedication, consistency and contribution to the community (December 2026)
+
+  [View certificate](certificates/crypto-flow-bot-v2.jpg){.btn .btn-sm .btn-outline-primary .cert-btn target="_blank"}
+
 ## Interests & Skills
 
 - Python Programming
