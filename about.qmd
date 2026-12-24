@@ -21,7 +21,8 @@ Technology.
 ## Education
 
 - **BSc in Applied Mathematics**, University of Rwanda, College of Science and Technology (2023 – present)
-  - Specialising in geospatial statistics, with a strong grounding in mathematics, statistics and data analysis
+  - Problem solving using the modules covered, including Machine Learning, Dynamical Systems, Numerical Analysis for Programming, Mathematical Biology and Optimal Control
+  - Trained in geospatial statistics, with a strong grounding in mathematics, statistics and data analysis
   - Using R, Python and ArcGIS in practical data analysis work
 
 ## Certifications
