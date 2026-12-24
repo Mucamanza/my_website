@@ -31,9 +31,22 @@ Technology.
 - Geospatial Analysis with GIS and ArcGIS
 - Climate Data Preparation and Visualisation
 - Artificial Intelligence & Machine Learning
-- Software Development
+- Software Development (Certified)
 - AI-Powered Trading Bots
 - Cryptocurrency, Forex, FinTech & Online Income
+
+## Hobbies
+
+- Reading books and exploring new ideas
+- Researching emerging technologies and innovations
+- Learning new programming languages and technologies
+- Creating educational and technology content
+- Exploring AI tools and practical applications
+- Networking and meeting professionals
+- Travelling and discovering new places
+- Mentoring and sharing knowledge with others
+- Solving mathematical and logical challenges
+- Exploring entrepreneurship and innovative business ideas
 
 [Download my full CV](CV.pdf){.btn .btn-primary role="button" target="_blank"}
 
