@@ -25,6 +25,8 @@ and financial technology.
 - Produced charts and maps to show trends and patterns in the data
 - Supported data analysis and spatial mapping using R and ArcGIS
 - Turned results into clear visual summaries that non-specialists can understand
+
+![Mean temperature (°C) over Rwanda and the surrounding region, made in R](images/rwanda-temperature-map.png){.project-img fig-alt="Gridded map of temperature in degrees Celsius over Rwanda and nearby areas, ranging from about 17 to 22 °C, with Rwanda's border outlined."}
 :::
 
 ::: {.project-card}
